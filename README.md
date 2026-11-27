@@ -6,6 +6,18 @@
 - 图片来源：Unsplash API（`/search/photos`）
 - 短句来源：内置 100 条（`assets/quotes.json`），10 个标签各 10 条
 
+## 下载方式
+
+**方式一：扫码打开下载页（推荐手机用户）**
+
+<img src="docs/download-qr.jpg" width="180" />
+
+用手机扫码（或电脑访问 <https://shale-orbit.github.io/daily_reading/>）打开应用演示站，点页面上「下载安卓安装包（推荐）」即可下载 arm64 版本；站内还能先看真机截图与功能介绍，再决定要不要装。
+
+**方式二：GitHub Releases（适合自选架构）**
+
+进入 [Releases 页面](https://github.com/shale-orbit/daily_reading/releases)，在最新版本的 Assets 里下载对应 APK：`arm64-v8a` 适用于绝大多数手机，`armeabi-v7a` 给较老的 32 位设备，`x86_64` 给模拟器；历史版本也都在这里保留。
+
 ## 真机演示
 
 <table>
