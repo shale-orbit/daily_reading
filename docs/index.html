@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日拾光 · Daily Light</title>
+<style>
+  :root {
+    --cream: #f6f1e7;
+    --paper: #fffdf8;
+    --ink: #26262b;
+    --muted: #7a756b;
+    --line: #e6ddcd;
+    --accent: #8a6d3b;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+    line-height: 1.8;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 56px 24px 64px; }
+  header { text-align: center; margin-bottom: 40px; }
+  .brand {
+    font-family: "Noto Serif SC", "Songti SC", SimSun, serif;
+    font-size: 40px; letter-spacing: 10px; font-weight: 600;
+  }
+  .en { font-size: 12px; letter-spacing: 6px; color: var(--muted); margin-top: 8px; }
+  .slogan { margin-top: 18px; color: var(--muted); font-size: 15px; }
+  .badges { margin-top: 14px; font-size: 12px; color: var(--muted); letter-spacing: 1px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 28px 0 8px; }
+  .btn {
+    display: inline-block; padding: 12px 26px; border-radius: 999px;
+    text-decoration: none; font-size: 14px; letter-spacing: 1px;
+    border: 1px solid var(--ink); transition: opacity .2s;
+  }
+  .btn:hover { opacity: .75; }
+  .btn.primary { background: var(--ink); color: var(--cream); }
+  .btn.ghost { color: var(--ink); background: transparent; }
+  .hint { text-align: center; font-size: 12px; color: var(--muted); margin-bottom: 36px; }
+  h2 {
+    font-family: "Noto Serif SC", "Songti SC", SimSun, serif;
+    font-size: 22px; letter-spacing: 4px; margin: 44px 0 18px;
+    padding-bottom: 10px; border-bottom: 1px solid var(--line);
+  }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .card {
+    background: var(--paper); border: 1px solid var(--line);
+    border-radius: 18px; overflow: hidden;
+  }
+  .card img { width: 100%; display: block; }
+  .card .body { padding: 16px 18px 18px; }
+  .card h3 { font-size: 15px; margin-bottom: 6px; letter-spacing: 1px; }
+  .card p { font-size: 13px; color: var(--muted); }
+  ul.features { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 28px; }
+  ul.features li { font-size: 14px; padding-left: 20px; position: relative; }
+  ul.features li::before { content: "·"; position: absolute; left: 4px; color: var(--accent); font-weight: 700; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 500; width: 130px; }
+  footer { margin-top: 48px; text-align: center; font-size: 12px; color: var(--muted); }
+  footer a { color: var(--accent); text-decoration: none; }
+  @media (max-width: 640px) {
+    .grid, ul.features { grid-template-columns: 1fr; }
+    .brand { font-size: 32px; letter-spacing: 6px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">每日拾光</div>
+    <div class="en">D A I L Y &nbsp; L I G H T</div>
+    <p class="slogan">每天一张高清风景壁纸，配一句治愈短句。<br>刷新换内容，一键把图文合成卡片存进相册。</p>
+    <p class="badges">Flutter · Android · Unsplash 壁纸 · 100 条内置短句</p>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/shale-orbit/daily_reading/releases/download/v1.0.0/app-arm64-v8a-release.apk">下载安卓安装包（推荐）</a>
+      <a class="btn ghost" href="https://github.com/shale-orbit/daily_reading/releases">全部版本</a>
+      <a class="btn ghost" href="https://github.com/shale-orbit/daily_reading">源码仓库</a>
+    </div>
+    <p class="hint">arm64 包适用于绝大多数近年的安卓手机；老设备与模拟器请去 Releases 选择对应架构。</p>
+  </header>
+
+  <h2>真机演示</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="screenshots/01-home.jpg" alt="首页">
+      <div class="body">
+        <h3>1. 首页：全屏壁纸 + 毛玻璃短句卡</h3>
+        <p>打开即展示当天的一期内容：日期胶囊、毛玻璃短句卡与摄影署名；同一天多次打开内容保持一致。</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="screenshots/02-refresh.jpg" alt="换一张">
+      <div class="body">
+        <h3>2. 换一张：刷新为新图新句</h3>
+        <p>点「换一张」或下拉刷新，异步请求下一张照片并随机换句；旧图垫底、模糊缩略图先行、高清淡入，失败可点重试。</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="screenshots/03-history.jpg" alt="历史">
+      <div class="body">
+        <h3>3. 历史图文：离线回看往期</h3>
+        <p>按日期倒序保留最近 30 期，含缩略图、期号与短句；数据来自本地缓存，断网也能翻看。</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="screenshots/04-save-card.jpg" alt="保存图文">
+      <div class="body">
+        <h3>4. 保存图文：合成带文案的卡片</h3>
+        <p>Canvas 合成 1080×1440 卡片，含短句、期号与摄影署名；预览后写入系统相册「每日拾光」。</p>
+      </div>
+    </div>
+  </div>
+
+  <h2>功能清单</h2>
+  <ul class="features">
+    <li>每日一期：日期 / 星期 / 期号自动计算</li>
+    <li>壁纸来自 Unsplash 搜索接口，批量取图本地消费</li>
+    <li>100 条内置短句，10 个主题，当日固定、刷新随机</li>
+    <li>刷新无纯色空档，失败可重试，后台预取下一张</li>
+    <li>历史保留 30 期，离线可回看，清空需二次确认</li>
+    <li>图文合成 1080×1440 卡片并保存到相册</li>
+    <li>摄影署名可跳转 Unsplash 摄影师主页</li>
+    <li>断网时保留当天内容并给出中文错误提示</li>
+  </ul>
+
+  <h2>技术栈</h2>
+  <table>
+    <tr><th>语言 / 框架</th><td>Dart 3.13 · Flutter 3.47（Material 3，仅 Android）</td></tr>
+    <tr><th>状态管理</th><td>StatefulWidget + setState</td></tr>
+    <tr><th>网络</th><td>http 调用 Unsplash REST API（异步 + 超时 + 异常映射）</td></tr>
+    <tr><th>图片</th><td>cached_network_image；dart:ui Canvas 合成</td></tr>
+    <tr><th>本地存储</th><td>shared_preferences</td></tr>
+    <tr><th>系统能力</th><td>gal 写相册；url_launcher 打开主页</td></tr>
+  </table>
+
+  <footer>
+    <p>壁纸来源 <a href="https://unsplash.com">Unsplash</a>，摄影版权归属各摄影师；短句为内置文案。</p>
+    <p>Demo 应用每小时 50 次 API 限额 · <a href="https://github.com/shale-orbit/daily_reading">shale-orbit/daily_reading</a></p>
+  </footer>
+</div>
+</body>
+</html>
